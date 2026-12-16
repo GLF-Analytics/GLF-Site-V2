@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-25",
+  "fetched_at": "2026-12-15",
   "since": "2026-03-01",
-  "until": "2026-11-25",
+  "until": "2026-12-15",
   "source": "Vercel Web Analytics, birthday-card-app project, card_generated events by month (cards, visitors = makers) and visits by month from the search hosts in bcStats.ts SEARCH_HOSTS (search_visitors), beta surfaces excluded",
   "months": [
     {
@@ -54,9 +54,15 @@
     },
     {
       "month": "2026-11",
-      "cards": 626,
-      "visitors": 340,
-      "search_visitors": 625
+      "cards": 732,
+      "visitors": 409,
+      "search_visitors": 741
+    },
+    {
+      "month": "2026-12",
+      "cards": 386,
+      "visitors": 248,
+      "search_visitors": 478
     }
   ]
 }
