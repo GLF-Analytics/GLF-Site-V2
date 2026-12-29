@@ -36,7 +36,7 @@ slots.forEach((slot, i) => {
   <span class="sr-only">A message types itself and the finished card appears.</span>
 
   <div aria-hidden="true">
-    <span class="block font-mono text-[11px] tracking-[0.15em] uppercase text-surface-600 mb-2">Their message</span>
+    <span class="block font-mono text-[11px] tracking-[0.15em] uppercase text-surface-500 mb-2">Their message</span>
     <div class="demo-input group-hover:border-gold-500/40 transition-colors">
       {slots.map((slot, i) => (
         <span class={`demo-typed demo-typed-${i + 1}`}>{slot.text}</span>
