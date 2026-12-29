@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-15",
+  "fetched_at": "2026-12-29",
   "window_days": 30,
-  "window_since": "2026-11-15",
-  "window_until": "2026-12-15",
-  "cards_30d": 732,
-  "cards_since_launch": 3435,
-  "visitors_30d": 1765,
-  "search_visitors_30d": 877,
+  "window_since": "2026-11-29",
+  "window_until": "2026-12-29",
+  "cards_30d": 962,
+  "cards_since_launch": 3973,
+  "visitors_30d": 2069,
+  "search_visitors_30d": 1038,
   "source": "Vercel Web Analytics, birthday-card-app project, beta surfaces excluded"
 }

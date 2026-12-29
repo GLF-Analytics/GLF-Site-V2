@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-15",
+  "fetched_at": "2026-12-29",
   "since": "2026-03-01",
-  "until": "2026-12-15",
+  "until": "2026-12-29",
   "source": "Vercel Web Analytics, birthday-card-app project, card_generated events by country, beta surfaces excluded",
   "countries": [
     {
       "code": "AE",
-      "visitors": 1,
-      "cards": 2
+      "visitors": 4,
+      "cards": 6
     },
     {
       "code": "AG",
@@ -26,8 +26,8 @@
     },
     {
       "code": "AU",
-      "visitors": 27,
-      "cards": 51
+      "visitors": 36,
+      "cards": 64
     },
     {
       "code": "AW",
@@ -36,8 +36,8 @@
     },
     {
       "code": "AZ",
-      "visitors": 3,
-      "cards": 4
+      "visitors": 4,
+      "cards": 5
     },
     {
       "code": "BA",
@@ -51,8 +51,8 @@
     },
     {
       "code": "BE",
-      "visitors": 9,
-      "cards": 15
+      "visitors": 11,
+      "cards": 19
     },
     {
       "code": "BG",
@@ -86,13 +86,13 @@
     },
     {
       "code": "CA",
-      "visitors": 61,
-      "cards": 95
+      "visitors": 71,
+      "cards": 108
     },
     {
       "code": "CH",
-      "visitors": 6,
-      "cards": 10
+      "visitors": 9,
+      "cards": 14
     },
     {
       "code": "CN",
@@ -126,8 +126,8 @@
     },
     {
       "code": "DE",
-      "visitors": 17,
-      "cards": 52
+      "visitors": 23,
+      "cards": 60
     },
     {
       "code": "DK",
@@ -146,18 +146,23 @@
     },
     {
       "code": "EG",
+      "visitors": 3,
+      "cards": 5
+    },
+    {
+      "code": "ER",
       "visitors": 1,
       "cards": 1
     },
     {
       "code": "ES",
-      "visitors": 7,
-      "cards": 18
+      "visitors": 8,
+      "cards": 20
     },
     {
       "code": "ET",
-      "visitors": 2,
-      "cards": 3
+      "visitors": 3,
+      "cards": 5
     },
     {
       "code": "FI",
@@ -171,13 +176,13 @@
     },
     {
       "code": "FR",
-      "visitors": 7,
-      "cards": 18
+      "visitors": 9,
+      "cards": 21
     },
     {
       "code": "GB",
-      "visitors": 150,
-      "cards": 276
+      "visitors": 180,
+      "cards": 322
     },
     {
       "code": "GR",
@@ -191,13 +196,13 @@
     },
     {
       "code": "HK",
-      "visitors": 3,
-      "cards": 4
+      "visitors": 6,
+      "cards": 11
     },
     {
       "code": "HR",
-      "visitors": 5,
-      "cards": 12
+      "visitors": 7,
+      "cards": 20
     },
     {
       "code": "HU",
@@ -211,8 +216,8 @@
     },
     {
       "code": "IE",
-      "visitors": 3,
-      "cards": 3
+      "visitors": 6,
+      "cards": 7
     },
     {
       "code": "IL",
@@ -221,13 +226,13 @@
     },
     {
       "code": "IM",
-      "visitors": 9,
-      "cards": 14
+      "visitors": 12,
+      "cards": 18
     },
     {
       "code": "IN",
-      "visitors": 73,
-      "cards": 127
+      "visitors": 84,
+      "cards": 145
     },
     {
       "code": "IQ",
@@ -236,28 +241,28 @@
     },
     {
       "code": "IT",
-      "visitors": 9,
-      "cards": 22
+      "visitors": 18,
+      "cards": 33
     },
     {
       "code": "JM",
-      "visitors": 1,
-      "cards": 1
+      "visitors": 2,
+      "cards": 2
     },
     {
       "code": "JP",
-      "visitors": 11,
-      "cards": 96
+      "visitors": 14,
+      "cards": 99
     },
     {
       "code": "KE",
-      "visitors": 3,
-      "cards": 4
+      "visitors": 4,
+      "cards": 5
     },
     {
       "code": "KR",
-      "visitors": 1,
-      "cards": 1
+      "visitors": 2,
+      "cards": 2
     },
     {
       "code": "KW",
@@ -286,8 +291,8 @@
     },
     {
       "code": "LK",
-      "visitors": 8,
-      "cards": 13
+      "visitors": 9,
+      "cards": 14
     },
     {
       "code": "LR",
@@ -321,8 +326,8 @@
     },
     {
       "code": "MT",
-      "visitors": 1,
-      "cards": 4
+      "visitors": 12,
+      "cards": 26
     },
     {
       "code": "MU",
@@ -331,8 +336,8 @@
     },
     {
       "code": "MW",
-      "visitors": 2,
-      "cards": 3
+      "visitors": 3,
+      "cards": 4
     },
     {
       "code": "MX",
@@ -356,8 +361,8 @@
     },
     {
       "code": "NL",
-      "visitors": 12,
-      "cards": 24
+      "visitors": 18,
+      "cards": 32
     },
     {
       "code": "NO",
@@ -366,18 +371,18 @@
     },
     {
       "code": "NP",
-      "visitors": 3,
-      "cards": 5
+      "visitors": 4,
+      "cards": 6
     },
     {
       "code": "NZ",
-      "visitors": 7,
-      "cards": 58
+      "visitors": 11,
+      "cards": 62
     },
     {
       "code": "OM",
-      "visitors": 2,
-      "cards": 3
+      "visitors": 3,
+      "cards": 5
     },
     {
       "code": "PG",
@@ -386,18 +391,18 @@
     },
     {
       "code": "PH",
-      "visitors": 3,
-      "cards": 5
+      "visitors": 4,
+      "cards": 9
     },
     {
       "code": "PK",
-      "visitors": 11,
-      "cards": 13
+      "visitors": 12,
+      "cards": 14
     },
     {
       "code": "PL",
-      "visitors": 6,
-      "cards": 32
+      "visitors": 8,
+      "cards": 36
     },
     {
       "code": "PR",
@@ -406,8 +411,8 @@
     },
     {
       "code": "PT",
-      "visitors": 4,
-      "cards": 8
+      "visitors": 6,
+      "cards": 12
     },
     {
       "code": "QA",
@@ -416,8 +421,8 @@
     },
     {
       "code": "RO",
-      "visitors": 1,
-      "cards": 1
+      "visitors": 6,
+      "cards": 9
     },
     {
       "code": "RU",
@@ -431,8 +436,8 @@
     },
     {
       "code": "SA",
-      "visitors": 6,
-      "cards": 9
+      "visitors": 8,
+      "cards": 11
     },
     {
       "code": "SC",
@@ -441,13 +446,13 @@
     },
     {
       "code": "SE",
-      "visitors": 3,
-      "cards": 11
+      "visitors": 7,
+      "cards": 29
     },
     {
       "code": "SG",
-      "visitors": 8,
-      "cards": 9
+      "visitors": 9,
+      "cards": 11
     },
     {
       "code": "SI",
@@ -455,9 +460,19 @@
       "cards": 6
     },
     {
+      "code": "SL",
+      "visitors": 1,
+      "cards": 1
+    },
+    {
       "code": "SR",
       "visitors": 3,
       "cards": 6
+    },
+    {
+      "code": "SS",
+      "visitors": 1,
+      "cards": 3
     },
     {
       "code": "SV",
@@ -470,6 +485,11 @@
       "cards": 5
     },
     {
+      "code": "TN",
+      "visitors": 2,
+      "cards": 3
+    },
+    {
       "code": "TR",
       "visitors": 8,
       "cards": 34
@@ -480,19 +500,24 @@
       "cards": 35
     },
     {
+      "code": "TW",
+      "visitors": 1,
+      "cards": 1
+    },
+    {
       "code": "UA",
-      "visitors": 11,
-      "cards": 17
+      "visitors": 15,
+      "cards": 22
     },
     {
       "code": "UG",
-      "visitors": 3,
-      "cards": 8
+      "visitors": 4,
+      "cards": 10
     },
     {
       "code": "US",
-      "visitors": 755,
-      "cards": 2024
+      "visitors": 869,
+      "cards": 2298
     },
     {
       "code": "UZ",
@@ -511,13 +536,13 @@
     },
     {
       "code": "VN",
-      "visitors": 1,
-      "cards": 1
+      "visitors": 2,
+      "cards": 2
     },
     {
       "code": "ZA",
-      "visitors": 24,
-      "cards": 39
+      "visitors": 26,
+      "cards": 42
     },
     {
       "code": "ZM",

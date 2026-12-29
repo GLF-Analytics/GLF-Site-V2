@@ -53,7 +53,7 @@ export const bcStatsSource = {
   // Search landing pages on the product, written as a word. The rule (S40, 10/20/26; S41, 11/17/26):
   // every URL in the live https://www.birthday-cards.ai/sitemap.xml minus the home page
   // and the eight utility pages (about, contact, faq, gallery, how-to-print, privacy,
-  // stats, terms; terms joined with credits, 11/3/26). Counted 12/15/26 = 40 (49 URLs; was 35 on 11/25, 34 on 11/17, 28 on 10/20). Recount at each refresh; this is the ONE home of
+  // stats, terms; terms joined with credits, 11/3/26). Counted 12/29/26 = 43 (52 URLs; was 40 on 12/15, 35 on 11/25, 34 on 11/17, 28 on 10/20). Recount at each refresh; this is the ONE home of
   // the number (the case study bullet carries no count).
-  seoPages: "Forty"
+  seoPages: "Forty-three"
 };

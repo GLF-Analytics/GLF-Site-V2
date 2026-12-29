@@ -36,7 +36,7 @@ export const meta = {
     "How birthday-cards.ai grew from a card maker for friends into a product built end to end with AI, run on its own analytics from the command line in Claude Code.",
   published: "2026-09-13",
   // Bumped once per copy change (S30 blog post), never per rebuild.
-  modified: "2026-12-15"
+  modified: "2026-12-29"
 };
 
 // Product names that carry a digit. The page strips these before the numeral
@@ -155,16 +155,16 @@ export const captions = {
 export type MethodCount = { method: string; cards: number; photo: boolean };
 
 export const methodMix = {
-  date: "2026-12-15",
+  date: "2026-12-29",
   headline: "of cards start with a photo",
-  window: "Search visitors, November 15 to December 14",
+  window: "Search visitors, November 29 to December 28",
   rows: [
-    { method: "Build from scratch", cards: 98, photo: false },
-    { method: "Transform a photo", cards: 93, photo: true },
-    { method: "Funny premade", cards: 35, photo: true },
-    { method: "Surprise me", cards: 97, photo: true }
+    { method: "Build from scratch", cards: 110, photo: false },
+    { method: "Transform a photo", cards: 112, photo: true },
+    { method: "Funny premade", cards: 57, photo: true },
+    { method: "Surprise me", cards: 100, photo: true }
   ] as MethodCount[],
-  source: "Claude Fun/analytics/analyses/2026-12-15-flow-mix/README.md"
+  source: "Claude Fun/analytics/analyses/2026-12-29-flow-mix/README.md"
 };
 
 export const faq: { q: string; a: string }[] = [
