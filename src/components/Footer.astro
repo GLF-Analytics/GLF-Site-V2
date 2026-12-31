@@ -16,12 +16,10 @@ const pageLinks: { label: string; href: string; external?: boolean }[] = [
 ---
 <footer class="relative border-t border-white/[0.06] bg-surface-950/50">
   <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-6">
-    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-      <span class="font-mono text-[11px] tracking-[0.1em] text-surface-500 uppercase lg:flex-shrink-0">
-        &copy; {new Date().getFullYear()} GLF Analytics. Los Angeles.
-      </span>
-
-      <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+    {/* S47 (12/30/26, his read: the icons sat off-centre on desktop): two rows. The
+        links on the left with the icons on the right, vertically centred against
+        both lines from 1024px; the copyright line under the links. Phones stack in that order. */}
+    <div class="grid gap-y-3 lg:grid-cols-[1fr_auto] lg:gap-x-8 lg:gap-y-1">
         <nav aria-label="More from GLF Analytics" class="flex flex-wrap items-center gap-x-6">
           {pageLinks.map((link) => (
             <a
@@ -34,7 +32,7 @@ const pageLinks: { label: string; href: string; external?: boolean }[] = [
             </a>
           ))}
         </nav>
-        <div class="flex items-center gap-4">
+        <div class="flex items-center gap-4 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
         <a
           href={socialLinks.linkedin}
           target="_blank"
@@ -80,7 +78,9 @@ const pageLinks: { label: string; href: string; external?: boolean }[] = [
           </svg>
         </a>
         </div>
-      </div>
+      <span class="font-mono text-[11px] tracking-[0.1em] text-surface-500 uppercase lg:col-start-1">
+        &copy; {new Date().getFullYear()} GLF Analytics. Los Angeles.
+      </span>
     </div>
   </div>
 </footer>
