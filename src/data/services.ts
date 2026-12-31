@@ -38,14 +38,6 @@ export type Service = {
   faq: { q: string; a: string }[];
 };
 
-/** The four steps are the same on every service page (the /contact FAQ says the same thing in one answer). */
-const steps = [
-  { name: "Exploration", text: "I map how the business runs today and where the friction is." },
-  { name: "A short ranked list", text: "I rank the few things worth building first." },
-  { name: "The build", text: "I build on the tools the team already has where that is possible." },
-  { name: "The hand over", text: "The team is trained to run it. You keep the code, the runbook and the accounts." }
-];
-
 export const services: Service[] = [
   {
     slug: "ai-integration-consulting",
@@ -157,15 +149,15 @@ export const services: Service[] = [
     summary: "Data warehouse consulting for growing brands. I build the BigQuery warehouse and the reporting the whole team works from.",
     description:
       "Data warehouse consulting for growing brands: BigQuery and SQL builds, GA4 tagging, dashboards and forecasting, so the team reports from one set of numbers.",
-    lede: "Data warehouse consulting for growing brands. I build the warehouse, most often on BigQuery, and the reporting a business runs on. The sources get connected and an order or a customer means the same thing in every report. The team gets dashboards it uses for daily decisions.",
+    lede: "I do data warehouse consulting for growing brands. I build the warehouse, most often on BigQuery, and the reporting the business runs on. The sources get connected, and a semantic layer gives everyone a shared understanding of how the metrics are defined. The team gets dashboards it uses for daily decisions.",
     serviceType: "Data warehouse and reporting consulting",
     audience: ["Consumer brands", "eCommerce and DTC brands", "Restaurant groups", "Startups", "Enterprise brand teams"],
     what: {
       heading: "What the work covers",
       items: [
-        "A SQL warehouse set up with the sources connected, most often on BigQuery",
+        "A SQL warehouse set up with the sources connected",
         "Tagging and analytics in GA4 and Google Tag Manager and a semantic layer on top",
-        "Dashboards in Looker Studio or Google Sheets",
+        "Dashboards and automated reports in Looker Studio or Google Sheets",
         "Forecasting models, from inventory projections to demand for new products",
         "The warehouse connected to AI for questions in plain language",
         "Training so the team runs it on its own"
@@ -179,7 +171,15 @@ export const services: Service[] = [
         "A warehouse the brand teams report from across more than one brand"
       ]
     },
-    how: { heading: "How it runs", steps },
+    how: {
+      heading: "How it runs",
+      steps: [
+        { name: "Exploration", text: "I map where the numbers come from today and which reports do not agree." },
+        { name: "A short ranked list", text: "I rank the few reports worth building first." },
+        { name: "The build", text: "I build on the tools the team already has where that is possible." },
+        { name: "The hand over", text: "The team is trained to run it. You keep the code, the runbook and the accounts." }
+      ]
+    },
     work: {
       heading: "Work like this",
       links: [
@@ -191,7 +191,7 @@ export const services: Service[] = [
         {
           href: "/ucan",
           label: "UCAN",
-          line: "A data stack on BigQuery with Looker Studio and Google Sheets. Automated performance reports the team used for daily decisions."
+          line: "A data stack on BigQuery with Looker Studio and Google Sheets. The team used its automated performance reports for daily decisions."
         },
         {
           href: "/gotham-goods",
@@ -201,7 +201,7 @@ export const services: Service[] = [
         {
           href: "/everything",
           label: "The long list",
-          line: "As the first data hire at Your Super I built the warehouse and forecasting as revenue passed $60 million. For Super Teeth I built a complete database and reporting system in six weeks."
+          line: "I was the first data hire at Your Super. I built the warehouse and the reporting as revenue passed $60 million, then the forecasting models operations used day to day."
         }
       ]
     },
@@ -232,7 +232,7 @@ export const services: Service[] = [
       },
       {
         q: "How long does a data warehouse build take",
-        a: "It depends on how many sources there are. A complete database and reporting system for one brand took six weeks. A warehouse for two brands inside an enterprise took four months."
+        a: "It depends on how many sources there are. A complete database and reporting system for one brand, Super Teeth, took six weeks. The Unilever warehouse for two brands took four months."
       },
       {
         q: "Who owns the data warehouse after the build",
