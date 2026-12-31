@@ -22,7 +22,7 @@ testimonial: "GLF built automated performance reports used across our business t
 testimonialAuthor: "Varun Sriram, Director of Partnerships @ UCAN"
 seoTitle: "UCAN: the data stack and digital strategy"
 metaDescription: "Built the data stack, then used it to run digital strategy across channels. BigQuery with Looker Studio and Sheets, then paid social, influencer and sampling."
-related: ["unilever", "design-your-data-warehouse"]
+related: ["unilever", "data-warehouse-consulting", "design-your-data-warehouse"]
 ---
 <section class="work-section">
   <h2>What I delivered</h2>

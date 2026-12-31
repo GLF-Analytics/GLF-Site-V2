@@ -3,8 +3,13 @@ export const siteUrl = "https://glfanalytics.com";
 // S36 (9/30/26): the hero line and the hero paragraph, cut to fit a search
 // result (title 60 characters, description 160, no comma in a title).
 export const defaultTitle = "GLF Analytics | The data and the tech behind growing brands";
+// S46 (12/30/26): the facts a searcher's AI answer used for this practice (data
+// analytics, eCommerce, AI integration, Los Angeles, growing brands and enterprise
+// teams) now sit in the two sentences machines read. The hero is untouched.
+// Before: "Gabriel Freeman helps brands grow by turning messy data into strategic
+// recommendations. Reporting since 2017, plus marketing, websites and AI workflows."
 export const defaultDescription =
-  "Gabriel Freeman helps brands grow by turning messy data into strategic recommendations. Reporting since 2017, plus marketing, websites and AI workflows.";
+  "Data analytics, eCommerce and AI integration consulting in Los Angeles. Gabriel Freeman has built reporting for growing brands and enterprise teams since 2017.";
 
 export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/gabriel-freeman-47b80389/",
@@ -37,7 +42,9 @@ export const orgInfo = {
   email: "gabrielf@glfanalytics.com",
   founder: "Gabriel Freeman",
   // S37: the practice in one sentence (also the opening line of /llms.txt) and the year it started.
-  description: "GLF Analytics is Gabriel Freeman's practice in Los Angeles, independent since 2021.",
+  // S46 (12/30/26), before: "GLF Analytics is Gabriel Freeman's practice in Los Angeles, independent since 2021."
+  description:
+    "GLF Analytics is an independent data analytics, eCommerce and AI integration consulting practice in Los Angeles. Gabriel Freeman has done this work since 2017 and the practice has been independent since 2021.",
   foundingDate: "2021",
   address: {
     city: "Los Angeles",
@@ -45,6 +52,15 @@ export const orgInfo = {
     country: "US"
   }
 };
+
+// S46 (12/30/26): where the practice works, for the ProfessionalService and the
+// service pages' schema. Los Angeles and Southern California in person, the
+// rest of the country remotely.
+export const areaServed = [
+  { "@type": "City", name: "Los Angeles" },
+  { "@type": "AdministrativeArea", name: "Southern California" },
+  { "@type": "Country", name: "United States" }
+];
 
 export const bcStatsSource = {
   label: "Vercel Web Analytics on birthday-cards.ai",

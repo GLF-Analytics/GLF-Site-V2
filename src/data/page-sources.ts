@@ -12,7 +12,7 @@
   is left out on purpose: a footer edit is not a new version of every page.
 */
 
-export type LlmsSection = "Main pages" | "Free tool" | "Writing";
+export type LlmsSection = "Main pages" | "Services" | "Free tool" | "Writing";
 
 export const WORK_DIR = "src/content/work";
 export const WORK_TEMPLATE = "src/pages/[slug].astro";
@@ -51,6 +51,18 @@ export const staticPages: { path: string; section: LlmsSection; sources: string[
     path: "/contact",
     section: "Main pages",
     sources: ["src/pages/contact.astro", "src/components/ContactForm.astro", "src/data/contact.ts"]
+  },
+  // S46 (12/30/26): the service pages. One data file and one component for both,
+  // so an edit to either dates both pages.
+  {
+    path: "/ai-integration-consulting",
+    section: "Services",
+    sources: ["src/pages/ai-integration-consulting.astro", "src/components/ServicePage.astro", "src/data/services.ts"]
+  },
+  {
+    path: "/data-warehouse-consulting",
+    section: "Services",
+    sources: ["src/pages/data-warehouse-consulting.astro", "src/components/ServicePage.astro", "src/data/services.ts"]
   },
   {
     path: "/design-your-data-warehouse",

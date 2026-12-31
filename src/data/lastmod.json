@@ -1,15 +1,17 @@
 {
-  "/": "2026-12-29",
-  "/work": "2026-12-15",
+  "/": "2026-12-30",
+  "/work": "2026-12-30",
   "/everything": "2026-10-01",
-  "/contact": "2026-10-02",
+  "/contact": "2026-12-30",
+  "/ai-integration-consulting": "2026-12-30",
+  "/data-warehouse-consulting": "2026-12-30",
   "/design-your-data-warehouse": "2026-10-02",
   "/using-data-to-build-with-ai": "2026-12-29",
-  "/bartaco": "2026-10-01",
-  "/birthday-cards": "2026-12-15",
-  "/construction-ai-integration": "2026-10-01",
-  "/fox-fodder-flowers": "2026-10-01",
-  "/gotham-goods": "2026-10-01",
-  "/ucan": "2026-10-01",
-  "/unilever": "2026-10-01"
+  "/bartaco": "2026-12-30",
+  "/birthday-cards": "2026-12-30",
+  "/construction-ai-integration": "2026-12-30",
+  "/fox-fodder-flowers": "2026-12-30",
+  "/gotham-goods": "2026-12-30",
+  "/ucan": "2026-12-30",
+  "/unilever": "2026-12-30"
 }

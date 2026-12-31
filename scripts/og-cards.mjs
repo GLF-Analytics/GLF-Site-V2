@@ -4,7 +4,7 @@
   headline, mono line, the domain in gold on the flat ground).
 
     npm run og            every card
-    npm run og -- ucan    one card (a case-study slug, or "default")
+    npm run og -- ucan    one card (a case-study slug, a service slug, or "default")
 
   Every word on a card is read from the page it belongs to, never typed here:
   a case study gives its clientType, title and summary (src/content/work/*.md);
@@ -23,6 +23,7 @@ import { join } from "node:path";
 
 const EDGE = "/mnt/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const WORK = "src/content/work";
+const SERVICES = "src/data/services.ts";
 const OUT = "public/images/og";
 const FONT = "https://cdn.jsdelivr.net/npm/geist@1.2.0/dist/fonts";
 
@@ -46,6 +47,13 @@ function cards() {
     const md = readFileSync(join(WORK, f), "utf8");
     list.push({ slug: f.replace(/\.md$/, ""), eyebrow: field(md, "clientType"), title: field(md, "title"), line: field(md, "summary") });
   }
+  // S46 (12/30/26): one card per service page. The data file keeps slug, eyebrow,
+  // title and summary in that order, each on one line in double quotes.
+  const ts = readFileSync(SERVICES, "utf8");
+  const rows = [...ts.matchAll(/^\s*slug: "([^"]+)",\s*\n\s*eyebrow: "([^"]+)",\s*\n\s*title: "([^"]+)",\s*\n\s*summary: "([^"]+)",/gm)];
+  const slugs = [...ts.matchAll(/^\s*slug: "([^"]+)"/gm)];
+  if (!rows.length || rows.length !== slugs.length) throw new Error(`[og] ${SERVICES}: ${slugs.length} services but ${rows.length} readable cards (slug, eyebrow, title, summary in order)`);
+  for (const [, slug, eyebrow, title, line] of rows) list.push({ slug, eyebrow, title, line });
   return list;
 }
 

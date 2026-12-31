@@ -14,6 +14,7 @@ import { staticPages, type LlmsSection } from "../data/page-sources";
 import { meta as contactMeta } from "../data/contact";
 import { intro as everythingIntro } from "../data/everything";
 import { meta as dataMeta } from "../data/how-data";
+import { serviceMeta } from "../data/services";
 import { meta as warehouseMeta } from "../data/warehouse-survey";
 import { workMeta } from "../data/work-page";
 
@@ -28,6 +29,9 @@ export const GET: APIRoute = async () => {
     "/work": workMeta(work.length),
     "/everything": { title: everythingIntro.title, description: everythingIntro.description },
     "/contact": contactMeta,
+    // S46 (12/30/26): the service pages, from their own titles and descriptions.
+    "/ai-integration-consulting": serviceMeta("ai-integration-consulting"),
+    "/data-warehouse-consulting": serviceMeta("data-warehouse-consulting"),
     "/design-your-data-warehouse": warehouseMeta,
     "/using-data-to-build-with-ai": dataMeta
   };
@@ -35,7 +39,7 @@ export const GET: APIRoute = async () => {
   const line = (path: string, title: string, description: string) =>
     `- [${title}](${siteUrl}${path === "/" ? "/" : path}): ${description.replace(/\.$/, "")}`;
 
-  const sections: LlmsSection[] = ["Main pages", "Free tool", "Writing"];
+  const sections: LlmsSection[] = ["Main pages", "Services", "Free tool", "Writing"];
   const body = sections.map((section) => {
     const rows = staticPages
       .filter((p) => p.section === section)
@@ -54,7 +58,7 @@ export const GET: APIRoute = async () => {
   const text = [
     `# ${siteName}`,
     `> ${defaultDescription}`,
-    `${orgInfo.description} He works with brands, restaurant groups, startups, construction management firms and marketing agencies. Email: ${orgInfo.email}.`,
+    `${orgInfo.description} He works with brands, restaurant groups, startups, construction management firms and marketing agencies. The construction practice has its own site at https://glf-ai.com. Email: ${orgInfo.email}.`,
     ...body,
     `## Case studies\n\n${caseStudies.join("\n")}`
   ].join("\n\n");

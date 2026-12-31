@@ -5,6 +5,7 @@ import { outboundRel, siteUrl } from "../config/site";
 import lastmod from "../data/lastmod.json";
 import published from "../data/published.json";
 import { meta as plannerMeta } from "../data/warehouse-survey";
+import { services } from "../data/services";
 
 export async function getStaticPaths() {
   const entries = await getCollection("work");
@@ -41,7 +42,9 @@ const ogImage = `${siteUrl}/images/og/${entry.slug}.png`;
 // S37: the "Related work" row. Keys are case-study slugs or one of these pages;
 // labels are the titles those pages already carry, so no new copy lives here.
 const RELATED_PAGES: Record<string, { href: string; label: string }> = {
-  [plannerMeta.slug]: { href: `/${plannerMeta.slug}`, label: plannerMeta.title }
+  [plannerMeta.slug]: { href: `/${plannerMeta.slug}`, label: plannerMeta.title },
+  // S46 (12/30/26): the service pages, by slug, under their own titles.
+  ...Object.fromEntries(services.map((s) => [s.slug, { href: `/${s.slug}`, label: s.title }]))
 };
 const allWork = await getCollection("work");
 const related = (entry.data.related ?? []).map((key) => {

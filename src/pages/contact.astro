@@ -9,8 +9,8 @@
 */
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ContactForm from "../components/ContactForm.astro";
-import { direct, faq, form, intents, meta } from "../data/contact";
-import { orgInfo, siteUrl, socialLinks } from "../config/site";
+import { construction, direct, faq, form, intents, meta } from "../data/contact";
+import { orgInfo, outboundRel, siteUrl, socialLinks } from "../config/site";
 import { env } from "../lib/leadCapture";
 import { assertClean } from "../lib/copyGuard";
 
@@ -18,7 +18,7 @@ export const prerender = true;
 
 const booking = env("BOOKING_URL") || "";
 const faqHeading = "Questions";
-const { words } = assertClean("contact", { meta, form, direct, faq, intents }, [meta.title, direct.heading, faqHeading, ...faq.map((f) => f.q)]);
+const { words } = assertClean("contact", { meta, form, direct, faq, intents, construction }, [meta.title, direct.heading, faqHeading, ...faq.map((f) => f.q)]);
 for (const s of [meta.lede, meta.description, ...faq.map((f) => f.a)]) if (/\d/.test(s)) throw new Error(`[contact] numeral in the prose: "${s.slice(0, 40)}"`);
 console.log(`[contact] ${words} words of copy, booking link ${booking ? "set" : "unset"}`);
 
@@ -72,6 +72,11 @@ const arrow = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" vi
             </li>
           </ul>
         </nav>
+
+        <p class="mt-8 max-w-xl text-sm text-surface-400 leading-relaxed">
+          {construction.line}
+          <a href={construction.href} target="_blank" rel={outboundRel(construction.href)} class="text-surface-200 underline underline-offset-4 decoration-white/20 hover:text-gold-500 transition-colors whitespace-nowrap">{construction.link}</a>
+        </p>
       </div>
 
       <div class="lg:col-span-7">

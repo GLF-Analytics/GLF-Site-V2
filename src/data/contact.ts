@@ -57,6 +57,13 @@ export const direct = {
   linkedin: "LinkedIn"
 };
 
+/** S46 (12/30/26): construction teams are sent to the practice's own site. */
+export const construction = {
+  line: "Construction management firm or general contractor? That practice has its own site.",
+  link: "Start at glf-ai.com",
+  href: "https://glf-ai.com/get-started"
+};
+
 export const faq: { q: string; a: string }[] = [
   {
     q: "What happens after I send this",

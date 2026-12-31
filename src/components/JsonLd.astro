@@ -1,5 +1,5 @@
 ---
-import { orgInfo, orgSameAs, personSameAs, siteName, siteUrl, defaultDescription } from "../config/site";
+import { areaServed, orgInfo, orgSameAs, personSameAs, siteName, siteUrl, defaultDescription } from "../config/site";
 
 
 // S36 (9/30/26): a raster logo (the safe format for rich results; the PNG is
@@ -45,7 +45,7 @@ const jsonLd = [
       "data infrastructure and reporting (BigQuery, SQL, Looker Studio)",
       "growth strategy and paid media",
       "eCommerce and digital systems (Shopify, CRMs, integrations)",
-      "AI tooling and document automation"
+      "AI integration, team training and document automation"
     ]
   },
   {
@@ -67,7 +67,7 @@ const jsonLd = [
     description: defaultDescription,
     address,
     founder: { "@id": `${siteUrl}/#person` },
-    areaServed: "US",
+    areaServed,
     // S37 (10/1/26): the four card titles in Capabilities.astro, word for word
     // (src/integrations/seoCheck.ts fails the build if the homepage does not show each one).
     serviceType: [

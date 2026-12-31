@@ -1,25 +1,35 @@
 ---
-import { orgInfo, socialLinks } from "../config/site";
+import { orgInfo, outboundRel, socialLinks } from "../config/site";
 
 // S36 (9/30/26): the planner and /work had no link on the site. The footer is
 // the one place the homepage links the planner (his call, 9/30); /work was
 // orphaned since S8. Text links, 44px tall like the icons.
-const pageLinks = [
+// S46 (12/30/26): the two service pages, and one row for the construction
+// practice on its own site (new tab, "noopener" so glf-ai.com sees the referrer).
+const pageLinks: { label: string; href: string; external?: boolean }[] = [
+  { label: "AI integration", href: "/ai-integration-consulting" },
+  { label: "Data warehouse and reporting", href: "/data-warehouse-consulting" },
   { label: "Design your data warehouse", href: "/design-your-data-warehouse" },
-  { label: "All work", href: "/work" }
+  { label: "All work", href: "/work" },
+  { label: "AI for construction management", href: "https://glf-ai.com", external: true }
 ];
 ---
 <footer class="relative border-t border-white/[0.06] bg-surface-950/50">
   <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-6">
-    <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-      <span class="font-mono text-[11px] tracking-[0.1em] text-surface-500 uppercase">
+    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <span class="font-mono text-[11px] tracking-[0.1em] text-surface-500 uppercase lg:flex-shrink-0">
         &copy; {new Date().getFullYear()} GLF Analytics. Los Angeles.
       </span>
 
       <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
         <nav aria-label="More from GLF Analytics" class="flex flex-wrap items-center gap-x-6">
           {pageLinks.map((link) => (
-            <a href={link.href} class="inline-flex items-center min-h-11 text-sm text-surface-400 hover:text-gold-500 transition-colors">
+            <a
+              href={link.href}
+              target={link.external ? "_blank" : undefined}
+              rel={link.external ? outboundRel(link.href) : undefined}
+              class="inline-flex items-center min-h-11 text-sm text-surface-400 hover:text-gold-500 transition-colors"
+            >
               {link.label}
             </a>
           ))}
