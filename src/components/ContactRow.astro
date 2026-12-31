@@ -1,0 +1,32 @@
+---
+/*
+  The closing row (S50, 12/31/26): one markup for the row that ends a case
+  study, /work, /everything, the data page and a service page. It was hand-copied
+  into five files. Each page passes its own sentence and its own label, so no
+  copy lives here. The link is the hero's gold button (Hero.astro); the default
+  slot takes the page's own secondary links. data-cta="close" is read by the
+  click listener in BaseLayout.astro (contact_click.from). The planner keeps its
+  own row (an email link) and does not use this.
+*/
+interface Props {
+  line: string;
+  label: string;
+  href?: string;
+  container?: "max-w-7xl" | "max-w-5xl";
+  pad?: string;
+  reveal?: boolean;
+}
+const { line, label, href = "/contact", container = "max-w-7xl", pad = "py-16 md:py-20", reveal = false } = Astro.props;
+---
+<section class={`px-6 md:px-12 lg:px-16 ${pad}${reveal ? " reveal" : ""}`} data-reveal={reveal ? "" : undefined}>
+  <div class={`${container} mx-auto flex flex-wrap items-center justify-between gap-6`}>
+    <p class="text-surface-400">{line}</p>
+    <div class="flex flex-wrap items-center gap-x-8 gap-y-3">
+      <a href={href} data-cta="close" class="btn-primary group">
+        <span>{label}</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="relative z-10 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14m-7-7l7 7-7 7" /></svg>
+      </a>
+      <slot />
+    </div>
+  </div>
+</section>

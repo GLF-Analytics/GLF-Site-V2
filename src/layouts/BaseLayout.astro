@@ -139,7 +139,7 @@ const breadcrumb =
     {/* Click events (S37, 10/1/26): one listener for every page, Vercel custom events
         through the window.va queue (a no-op in dev). Two properties at most per event.
         outbound_click = any link off the site; contact_click = a link to /contact
-        (from = nav, footer or page); email_click = a mailto; planner_click = a link
+        (from = the link's data-cta: hero, mid or close; else nav, footer or page; S50); email_click = a mailto; planner_click = a link
         to the planner. The forms and the planner keep their own events. All go through
         window.glfTrack (S38). */}
     <script is:inline>
@@ -157,7 +157,7 @@ const breadcrumb =
           data = { host: a.host.replace(/^www\./, ""), page: page };
         } else if (a.pathname === "/contact" && page !== "/contact") {
           name = "contact_click";
-          data = { page: page, from: a.closest("nav.nav-glass") ? "nav" : a.closest("footer") ? "footer" : "page" };
+          data = { page: page, from: a.getAttribute("data-cta") || (a.closest("nav.nav-glass") ? "nav" : a.closest("footer") ? "footer" : "page") };
         } else if (a.pathname === "/design-your-data-warehouse" && page !== a.pathname) {
           name = "planner_click";
           data = { page: page };

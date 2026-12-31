@@ -6,7 +6,11 @@ import { orgInfo, outboundRel, socialLinks } from "../config/site";
 // orphaned since S8. Text links, 44px tall like the icons.
 // S46 (12/30/26): the two service pages, and one row for the construction
 // practice on its own site (new tab, "noopener" so glf-ai.com sees the referrer).
+// S50 (12/31/26): Contact leads the row, so every page ends with a route to the form;
+// left out on /contact itself.
+const onContact = Astro.url.pathname.replace(/\/$/, "") === "/contact";
 const pageLinks: { label: string; href: string; external?: boolean }[] = [
+  ...(onContact ? [] : [{ label: "Contact", href: "/contact" }]),
   { label: "AI integration", href: "/ai-integration-consulting" },
   { label: "Data warehouse and reporting", href: "/data-warehouse-consulting" },
   { label: "Design your data warehouse", href: "/design-your-data-warehouse" },

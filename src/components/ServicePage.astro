@@ -14,10 +14,18 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { areaServed, outboundRel, siteUrl } from "../config/site";
 import { assertClean } from "../lib/copyGuard";
 import { service } from "../data/services";
+import { intents } from "../data/contact";
+import ContactRow from "./ContactRow.astro";
 
 const { slug } = Astro.props;
 const s = service(slug);
 const pageUrl = `${siteUrl}/${s.slug}`;
+// S50 (12/31/26): the page's two routes to /contact carry the matching topic, which the
+// form already reads from ?intent= (ContactForm.astro). Values are the form's own; a rename there throws here.
+const INTENT_BY_SLUG: Record<string, string> = { "ai-integration-consulting": "ai tooling", "data-warehouse-consulting": "database work" };
+const intent = INTENT_BY_SLUG[s.slug];
+if (intent && !intents.some((i) => i.value === intent)) throw new Error(`[service ${s.slug}] "${intent}" is not a contact form topic`);
+const contactHref = intent ? `/contact?intent=${encodeURIComponent(intent)}` : "/contact";
 const faqHeading = "Questions";
 
 const headings = [
@@ -73,12 +81,14 @@ const h2 = "font-mono text-[11px] tracking-[0.15em] text-gold-500";
         <span class="label block mb-4">{s.eyebrow}</span>
         <h1 class="heading-display text-4xl md:text-5xl text-white text-balance">{s.title}</h1>
         <p class="mt-6 text-surface-300 text-base md:text-lg leading-relaxed max-w-2xl">{s.lede}</p>
-        <div class="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-          <a href="/contact" class="group inline-flex items-center gap-2 py-2.5 text-base text-white font-medium hover:text-gold-500 transition-colors">
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href={contactHref} data-cta="hero" class="btn-primary group">
             <span>Get in touch</span>
-            <Fragment set:html={arrow} />
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="relative z-10 transition-transform group-hover:translate-x-1" aria-hidden="true"><path d="M5 12h14m-7-7l7 7-7 7" /></svg>
           </a>
-          <a href="#work" class="inline-flex items-center py-2.5 text-base text-surface-300 hover:text-gold-500 transition-colors">See the work</a>
+          <a href="#work" class="btn-secondary">
+            <span>See the work</span>
+          </a>
         </div>
       </div>
     </div>
@@ -189,18 +199,9 @@ const h2 = "font-mono text-[11px] tracking-[0.15em] text-gold-500";
     </div>
   </section>
 
-  <section class="px-6 md:px-12 lg:px-16 py-16 md:py-20">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-6">
-      <p class="text-surface-400">Working on something like this?</p>
-      <div class="flex flex-wrap gap-x-8 gap-y-3">
-        <a href="/contact" class="group inline-flex items-center gap-2 text-sm text-white font-medium hover:text-gold-500 transition-colors">
-          <span>Get in touch</span>
-          <Fragment set:html={arrow} />
-        </a>
-        <a href="/" class="text-sm text-surface-300 hover:text-gold-500 transition-colors">Back to the homepage</a>
-      </div>
-    </div>
-  </section>
+  <ContactRow line="Working on something like this?" label="Get in touch" href={contactHref}>
+      <a href="/" class="text-sm text-surface-300 hover:text-gold-500 transition-colors">Back to the homepage</a>
+  </ContactRow>
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 </BaseLayout>
