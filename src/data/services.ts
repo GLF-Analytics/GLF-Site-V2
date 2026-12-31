@@ -54,38 +54,46 @@ export const services: Service[] = [
     summary: "AI integration consulting for brands, restaurant groups and startups. I build the tools and train the people who use them.",
     description:
       "AI integration consulting in Los Angeles for brands, restaurant groups and startups: workflow audits, custom tools, team training and human review.",
-    lede: "AI integration consulting for brands, restaurant groups and startups. I help a team decide where AI fits and where it does not. Then I build the tools and train the people who use them. I am based in Los Angeles and work with teams in Southern California and across the United States.",
+    lede: "I help brands, restaurant groups and startups decide where AI fits in their work and where it does not. Then I build the tools and train the people who use them. At a construction management company in LA, hours went to formatting and re-typing reports. Now an employee submits a short form, attaches a contractor PDF and gets back a branded weekly report. I am an AI integration consultant based in Los Angeles.",
     serviceType: "AI integration consulting",
     audience: ["Consumer brands", "Restaurant groups", "Startups", "Construction management firms"],
     what: {
       heading: "What the work covers",
       items: [
         "An audit of the workflows the team runs today and a ranked plan for the AI tools that fit them",
-        "Custom tools on software the team already uses: report and document generators on Power Automate and the Claude API",
-        "Company data connected to AI so people ask questions in plain language, like the knowledge base regional managers at a restaurant group question in Claude",
-        "Team training and a prompt library the team maintains",
-        "A named human reviewer on every workflow before anything reaches a client",
-        "Products built end to end with Claude Code when the tool does not exist yet"
+        "AI automation such as report and document generators, built on Power Automate and the Claude API",
+        "Company data people can question in plain language",
+        "Team training and a prompt library the team maintains. One company's library has fifteen prompts on five shelves.",
+        "A named human reviewer on every workflow and a strict QA protocol",
+        "Custom tools and full products built with Claude Code, like birthday-cards.ai"
       ]
     },
-    how: { heading: "How it runs", steps },
+    how: {
+      heading: "How it runs",
+      steps: [
+        { name: "Exploration", text: "I map how the business runs today and where the friction is." },
+        { name: "A short ranked list", text: "I rank the few workflows worth building first." },
+        { name: "The build", text: "I build on tools the team already has where that is possible and train the people who will use them." },
+        { name: "The hand over", text: "The team runs the tools and maintains the prompt library. You keep the code, the runbook and the accounts." }
+      ]
+    },
     work: {
       heading: "Work like this",
       links: [
         {
           href: "/construction-ai-integration",
           label: "AI for construction management",
-          line: "A weekly report generator and a bid comparison tool for a construction management company in LA. One review showed a $1.3M headline gap between two bids was misleading. The whole team was prompting by month four."
+          line: "A weekly report generator and a bid comparison tool for a construction management company in LA. One review showed a $1.3M headline gap between two bids was misleading. Eight rounds of training. The whole team was prompting by month four."
         },
         {
           href: "/birthday-cards",
           label: "birthday-cards.ai",
-          line: "An AI card generator I designed and built with Claude Code. It runs on its own analytics with rate limits and spend caps."
+          line: "An AI card generator I designed and built with Claude Code. Every page and button is measured, and rate limits and spend caps stop a traffic spike from running up the bill."
         },
         {
-          href: "/bartaco",
+          href: "/everything#bartaco",
           label: "bartaco",
-          line: "An AI-assisted creative workflow turns a concept into a finished email campaign. Regional managers ask a knowledge base questions in Claude."
+          line: "An AI-assisted creative workflow turns a concept into a finished Klaviyo campaign. Regional managers question a knowledge base directly in Claude."
         }
       ]
     },
@@ -107,22 +115,26 @@ export const services: Service[] = [
         {
           href: "/data-warehouse-consulting",
           label: "Data warehouse and reporting consulting",
-          line: "AI answers are only as good as the warehouse they read from."
+          line: "The warehouse and reporting that AI answers are drawn from."
         }
       ]
     },
     faq: [
       {
         q: "What does an AI integration consultant do",
-        a: "I map how the team works today and pick the few workflows where AI saves time. Then I build the tools and train the people who use them. Every workflow gets a named human reviewer, and the work ends with tools the team runs on its own."
+        a: "I look at how a team works and pick the few workflows where AI saves time. I build the tools for those and train the people who use them. The work ends with tools the team runs on its own."
       },
       {
         q: "Do you work with companies outside Los Angeles",
         a: "Yes. I am based in Los Angeles and work with teams in Southern California and across the United States."
       },
       {
+        q: "Does the team have to learn new software",
+        a: "At a construction management company in LA the report generator runs on Power Automate, the Claude API and Azure Document Intelligence. There was no new software for the team to learn."
+      },
+      {
         q: "How long does AI integration take",
-        a: "It depends on the team and the workflows. At a construction management company in LA the whole team was licensed and prompting by month four, after eight rounds of training."
+        a: "At a construction management company in LA the whole team was prompting by month four."
       },
       {
         q: "Which AI tools do you work with",
@@ -130,7 +142,7 @@ export const services: Service[] = [
       },
       {
         q: "How do you keep company data private",
-        a: "I ask where the data goes before anything else. I only recommend tools that keep client data private, and if a tool cannot answer that cleanly I do not recommend it."
+        a: "I ask where the data goes before anything else. If a tool cannot answer that cleanly I do not recommend it."
       },
       {
         q: "Do you work with construction firms",
